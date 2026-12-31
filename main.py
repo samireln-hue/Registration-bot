@@ -20,7 +20,7 @@ from telegram.ext import (
 
 # -------------------- إعدادات عامة --------------------
 BOT_VERSION = "1.5.0"
-BOT_OWNER = "سامير مبارك بن جغلولي"
+BOT_OWNER = " محب علم الفرائض والمواريث سمير مبارك بن جغلولي"
 BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
 ADMIN_IDS = {
     int(x.strip()) for x in os.getenv("ADMIN_IDS", "").split(",")
